@@ -1,0 +1,179 @@
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                                                                           ║
+║      🎯 DATA BACKUP PIPELINE - START HERE                                ║
+║                                                                           ║
+║      Complete system to export & store all CRM data using Service Key    ║
+║                                                                           ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  📝 SETUP (5 MINUTES - DO THIS FIRST)                                   ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+1. Create Supabase Storage Bucket
+   ┌─────────────────────────────────────────────────────────────┐
+   │ • Go to: https://supabase.com/dashboard                    │
+   │ • Navigate to: Storage → New bucket                        │
+   │ • Bucket name: crm-backups                                 │
+   │ • Make it: Public ✅                                       │
+   │ • Click: Create bucket                                     │
+   └─────────────────────────────────────────────────────────────┘
+
+2. Access the Backup Page
+   ┌─────────────────────────────────────────────────────────────┐
+   │ • Run app: flutter run -d macos                            │
+   │ • Login as Admin                                           │
+   │ • Open sidebar                                             │
+   │ • Click: "Data Backup & Export" (new menu item)            │
+   └─────────────────────────────────────────────────────────────┘
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  🚀 USAGE (30 SECONDS)                                                  ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+Create & Save Backup:
+┌─────────────────────────────────────────────────────────────┐
+│ 1. Click "Create Backup"                                    │
+│    → Wait for green checkmark ✅                           │
+│                                                             │
+│ 2. Click "Save to Storage"                                  │
+│    → Success notification appears                           │
+│                                                             │
+│ 3. Done! Your data is backed up 🎉                          │
+└─────────────────────────────────────────────────────────────┘
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  📊 WHAT GETS BACKED UP                                                 ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+✅ ALL Leads         (tblleads)          → Complete lead records
+✅ ALL Staff         (tblstaff)          → Employee/staff data
+✅ ALL Lead Statuses (tblleads_status)   → Status definitions
+✅ ALL Notes         (tblnotes)          → Notes & interactions
+
+Format: JSON with timestamps and statistics
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  ⚡ KEY FEATURES                                                         ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+1. One-Click Export
+   • Complete database backup in seconds
+   • Shows real-time progress
+
+2. Cloud Storage
+   • Automatic upload to Supabase Storage
+   • Secure & accessible from anywhere
+
+3. Clipboard Copy
+   • Copy entire backup as JSON
+   • Paste into Excel, analysis tools, etc.
+
+4. Backup Management
+   • View all saved backups
+   • Delete old backups
+   • Download anytime
+
+5. Statistics Dashboard
+   • Total backups
+   • Storage used
+   • Record counts
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  🔒 SECURITY                                                             ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+Service Role Key: Already configured ✅
+• Admin-level access
+• Bypasses RLS policies
+• Full database read/write
+• Secure & authenticated
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  🎯 USE CASES                                                            ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+• Daily backups for disaster recovery
+• Data migration between environments
+• Export to Excel/Power BI for analysis
+• Compliance & audit trails
+• Copy production data to test
+• Generate reports for clients
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  📚 DOCUMENTATION                                                        ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+📖 BACKUP_SETUP_GUIDE.md         → Complete detailed guide
+⚡ BACKUP_QUICK_START.md          → 2-minute quick reference
+📋 BACKUP_PIPELINE_OVERVIEW.txt  → Visual feature summary
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  ⚠️  IMPORTANT NOTES                                                     ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+• Backup files are named: backup_YYYY-MM-DDTHH-MM-SS.json
+• Files are stored in: Supabase Storage → crm-backups bucket
+• Service key is already configured in the app
+• Only admins can access the backup page
+• Backups include ALL data with full details
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  🛠️  TROUBLESHOOTING                                                     ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+Error: "Bucket does not exist"
+   ✅ Create the "crm-backups" bucket (Step 1 above)
+
+Error: "Permission denied"
+   ✅ Make bucket public or add storage policies
+
+Error: "No data exported"
+   ✅ Check service key in supabase_config.dart
+   ✅ Verify tables exist in database
+
+Backups not showing:
+   ✅ Click refresh icon in app
+   ✅ Check Supabase Storage directly
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  ✅ QUICK CHECKLIST                                                      ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+[ ] Created "crm-backups" bucket in Supabase
+[ ] Made bucket public
+[ ] Ran the app
+[ ] Logged in as admin
+[ ] Opened backup page from sidebar
+[ ] Created first test backup
+[ ] Saved backup to storage
+[ ] Verified backup in Supabase Storage
+
+
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                                                                           ║
+║  🎉 READY TO USE!                                                         ║
+║                                                                           ║
+║  After setup, you can backup your entire CRM database with:              ║
+║  1. One click to create backup                                           ║
+║  2. One click to save to cloud storage                                   ║
+║                                                                           ║
+║  Your service role key handles everything automatically! 🚀              ║
+║                                                                           ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+
+Need detailed instructions? → Read BACKUP_SETUP_GUIDE.md
+Need quick reference?       → Read BACKUP_QUICK_START.md
+
+

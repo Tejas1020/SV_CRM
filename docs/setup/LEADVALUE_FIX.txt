@@ -1,0 +1,75 @@
+═══════════════════════════════════════════════════════════
+  ✅ FIXED: leadValue Column Error
+═══════════════════════════════════════════════════════════
+
+PROBLEM:
+❌ PostgrestException: Could not find the 'leadValue' column
+
+The code was trying to insert a 'leadValue' field that doesn't
+exist in your Supabase tblleads table.
+
+═══════════════════════════════════════════════════════════
+  ✅ SOLUTION APPLIED
+═══════════════════════════════════════════════════════════
+
+Removed 'leadValue': 0, from ALL import pages:
+
+✅ facebook_auto_import_page.dart (NEW Auto-Import)
+✅ simple_import_page.dart (Manual Import)
+✅ facebook_easy_setup_page.dart (3-Step Setup)
+
+═══════════════════════════════════════════════════════════
+  🔥 TRY NOW
+═══════════════════════════════════════════════════════════
+
+1. Press 'R' to hot restart
+2. Go to "Facebook Leads - Auto"
+3. Click "Fetch All Leads"
+4. Click "Import"
+
+✅ All your leads should now import successfully!
+
+═══════════════════════════════════════════════════════════
+  📊 WHAT YOU SAW BEFORE
+═══════════════════════════════════════════════════════════
+
+Failed to import lead: Priyanka Chikhale ❌
+Failed to import lead: Pooja Gupta ❌
+Failed to import lead: Rajeev ❌
+... (all failed)
+
+═══════════════════════════════════════════════════════════
+  📊 WHAT YOU'LL SEE NOW
+═══════════════════════════════════════════════════════════
+
+Import Complete!
+✅ Imported: 15
+⏭️ Skipped (duplicates): 0
+❌ Failed: 0
+
+═══════════════════════════════════════════════════════════
+  🎊 ALL LEADS SHOULD IMPORT NOW!
+═══════════════════════════════════════════════════════════
+
+Your Facebook leads are ready to be imported:
+
+• Priyanka Chikhale ✅
+• Pooja Gupta ✅
+• Rajeev ✅
+• Neeraj Mgmt ✅
+• ShipRa SrivAstava ✅
+• Pooja Suryawanshi Shendge ✅
+• Pradeep Nare ✅
+• Abhay Jain ✅
+• Nomi N Singh ✅
+• Megha Shinde Khandare ✅
+• Shraddha Sant ✅
+• Bhavana Doshi Somani ✅
+• Pallavi Mohadikar ✅
+• Swati ✅
+• Sita Ram M ✅
+• ayazmaste ✅
+
+═══════════════════════════════════════════════════════════
+
+

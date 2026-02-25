@@ -1,0 +1,247 @@
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                                                                           ║
+║                  📅 DAILY BACKUP SYSTEM - QUICK GUIDE                     ║
+║                                                                           ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  🎯 FOR ADMIN - DAILY ROUTINE (30 SECONDS)                              ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+1. Open: Admin Dashboard → Sidebar → "Data Backup & Export"
+
+2. Click: BIG BUTTON → "Daily Backup (All Formats)"
+
+3. Wait: Progress indicator (~10-30 seconds)
+
+4. Done! ✅ Success notification appears
+
+What You Get:
+  ✅ 1 JSON file (technical backup)
+  ✅ 4 CSV files (Excel-ready: leads, staff, notes, statuses)
+  ✅ 1 SQL file (database import)
+  ───────────────────────
+  📦 Total: 6 files saved automatically to cloud
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  📊 FOR NON-TECHNICAL USERS - READING DATA                              ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+Opening CSV Files in Excel:
+┌─────────────────────────────────────────────────────────────┐
+│ 1. Download CSV file from Supabase Storage                 │
+│ 2. Double-click the file                                    │
+│ 3. Opens in Excel automatically                             │
+│ 4. All data in neat, readable columns!                      │
+└─────────────────────────────────────────────────────────────┘
+
+What You'll See (Example - leads.csv):
+┌───┬────────┬──────────────┬──────────────┬────────┬─────────────┐
+│ID │ Name   │ Email        │ Phone Number │ Status │ Assigned To │
+├───┼────────┼──────────────┼──────────────┼────────┼─────────────┤
+│ 1 │ John D │ john@co.com  │ 555-1234     │ New    │ Staff01     │
+│ 2 │ Jane S │ jane@co.com  │ 555-5678     │ Active │ Staff02     │
+└───┴────────┴──────────────┴──────────────┴────────┴─────────────┘
+
+✅ Easy to filter, sort, and analyze!
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  📋 WHAT DATA IS INCLUDED                                                ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+✅ ALL Leads (complete details)
+   • Name, Email, Phone, Company
+   • Status and Assignment
+   • Last Contact Date
+   • Lead Value and Type
+   • ⭐ WHO SENT BACK the lead
+   • ⭐ WHEN it was REASSIGNED
+   • Full address and location
+
+✅ ALL Staff/Employees
+   • Names and contact info
+   • Staff codes
+   • Full roster
+
+✅ ALL Notes (complete history)
+   • Every note and comment
+   • Who added each note
+   • Date and time
+   • Full interaction timeline
+
+✅ ALL Status Definitions
+   • Status names and colors
+   • Configuration
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  📁 FILE FORMATS EXPLAINED                                               ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ CSV FILES (4 files) - Best for Excel Users                         │
+├─────────────────────────────────────────────────────────────────────┤
+│ • leads_[date].csv        → All lead data                           │
+│ • staff_[date].csv        → All employees                           │
+│ • notes_[date].csv        → All notes & interactions                │
+│ • lead_statuses_[date].csv → Status list                            │
+│                                                                     │
+│ ✅ Opens in Excel/Google Sheets                                     │
+│ ✅ User-friendly column names (plain English)                       │
+│ ✅ Easy to filter, sort, analyze                                    │
+│ ✅ Perfect for non-technical users                                  │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ SQL FILE (1 file) - Best for Database Import                       │
+├─────────────────────────────────────────────────────────────────────┤
+│ • backup_[date].sql       → All data as SQL INSERT statements       │
+│                                                                     │
+│ ✅ Ready to import into any database                                │
+│ ✅ Proper INSERT statements                                         │
+│ ✅ Comments and sections                                            │
+│ ✅ Maintains all relationships                                      │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ JSON FILE (1 file) - Best for Developers                           │
+├─────────────────────────────────────────────────────────────────────┤
+│ • backup_[date].json      → Structured data with metadata           │
+│                                                                     │
+│ ✅ Complete structured data                                         │
+│ ✅ Includes metadata & statistics                                   │
+│ ✅ Easy to parse programmatically                                   │
+└─────────────────────────────────────────────────────────────────────┘
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  💡 COMMON USE CASES                                                     ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+1. Daily Backup (Admin)
+   ┌──────────────────────────────────────────────────────┐
+   │ Every morning: Click "Daily Backup (All Formats)"   │
+   │ → Data is safe → Continue working                    │
+   └──────────────────────────────────────────────────────┘
+
+2. Share Data with Team
+   ┌──────────────────────────────────────────────────────┐
+   │ Download CSV files → Email to team → They open in   │
+   │ Excel → Easy to read and analyze!                    │
+   └──────────────────────────────────────────────────────┘
+
+3. Analyze in Excel
+   ┌──────────────────────────────────────────────────────┐
+   │ Open leads.csv → Use filters, pivot tables, charts   │
+   │ → Find trends and patterns                           │
+   └──────────────────────────────────────────────────────┘
+
+4. Historical Records
+   ┌──────────────────────────────────────────────────────┐
+   │ Keep weekly/monthly backups → Track changes over    │
+   │ time → Audit trail → Compliance ready                │
+   └──────────────────────────────────────────────────────┘
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  ⏰ RECOMMENDED BACKUP SCHEDULE                                          ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+Daily:    ✅ Every morning (9 AM)
+          ✅ Before major changes
+          ✅ After bulk imports
+
+Weekly:   ✅ Full backup on Friday
+          ✅ Download and archive locally
+
+Monthly:  ✅ First day of each month
+          ✅ Long-term archive
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  🎯 INDIVIDUAL EXPORT OPTIONS                                            ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+If you need just one format:
+
+┌─────────────────────────────────────────────────────────────┐
+│ "Export CSV"  → Creates 4 CSV files                         │
+│ Use for: Excel analysis, sharing with non-technical users   │
+└─────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────┐
+│ "Export SQL"  → Creates 1 SQL file                          │
+│ Use for: Database import, migration, IT department          │
+└─────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────┐
+│ "Export JSON" → Creates 1 JSON file                         │
+│ Use for: API integration, developers, technical backup      │
+└─────────────────────────────────────────────────────────────┘
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  ⚡ QUICK TIPS                                                            ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+✅ Use "Daily Backup (All Formats)" for complete peace of mind
+✅ CSV files are perfect for non-technical users
+✅ All backups include reassignment history automatically
+✅ Files are named with timestamps for easy identification
+✅ Everything saves to Supabase Storage automatically
+✅ No technical knowledge needed to use CSV files
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  📦 WHERE ARE FILES STORED?                                              ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+Location: Supabase Storage → crm-backups bucket
+
+To Download:
+1. Go to: https://supabase.com/dashboard
+2. Click: Storage
+3. Select: crm-backups bucket
+4. Download: Any file you need
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  🎉 BENEFITS                                                              ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+For Admin:
+  ✅ One-click daily backup
+  ✅ All formats automatically
+  ✅ Peace of mind
+  ✅ Data always safe
+
+For Team:
+  ✅ Easy-to-read CSV files
+  ✅ No technical knowledge needed
+  ✅ Open in Excel/Google Sheets
+  ✅ Share data easily
+
+For Business:
+  ✅ Complete audit trail
+  ✅ Compliance ready
+  ✅ Historical records
+  ✅ Disaster recovery
+
+
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                                                                           ║
+║  🎯 REMEMBER:                                                             ║
+║                                                                           ║
+║  Click "Daily Backup (All Formats)" every morning!                       ║
+║  CSV files are perfect for Excel users                                   ║
+║  All data includes reassignment and notes history                        ║
+║  Everything is automatically saved to secure cloud storage               ║
+║                                                                           ║
+║  Your data is SAFE, ACCESSIBLE, and EASY TO USE! 🎉                      ║
+║                                                                           ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+

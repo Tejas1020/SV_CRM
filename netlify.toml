@@ -1,0 +1,57 @@
+[build]
+  # Publish directory - where Netlify should look for your files
+  publish = "build/web"
+  
+  # Build command (if using Netlify CI/CD)
+  command = "flutter build web --release --base-href=/"
+
+[[redirects]]
+  # Handle Flutter web routing - redirect all routes to index.html
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Headers for better caching and security
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Disable caching for HTML files to ensure fresh version loads
+[[headers]]
+  for = "*.html"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"
+    Pragma = "no-cache"
+    Expires = "0"
+
+# Disable caching for manifest and version files
+[[headers]]
+  for = "*.json"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"
+    Pragma = "no-cache"
+    Expires = "0"
+
+# Disable caching for service worker files
+[[headers]]
+  for = "*service*.js"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"
+    Pragma = "no-cache"
+    Expires = "0"
+
+# Long-term caching for JS files (with versioning)
+[[headers]]
+  for = "*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "*.wasm"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+

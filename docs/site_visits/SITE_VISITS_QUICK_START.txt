@@ -1,0 +1,108 @@
+╔══════════════════════════════════════════════════════════════════╗
+║           📅 SITE VISIT MANAGEMENT - QUICK START                ║
+╚══════════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🚀 SETUP (Do this ONCE)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Open Supabase Dashboard → SQL Editor
+2. Run the file: supabase_site_visits_table.sql
+3. Verify table 'tblsite_visits' is created
+4. Done! ✅
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+👤 FOR EMPLOYEES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ACCESS:
+  → Login → Menu ☰ → "My Site Visits"
+
+SCHEDULE NEW VISIT:
+  → Tap "Schedule Visit" button
+  → Fill in:
+     • Client Name
+     • Client Contact (phone/email)
+     • Property Interested In
+     • Visit Date & Time
+     • Notes (optional)
+  → Tap "Schedule Visit" to save
+
+VIEW VISITS:
+  → Today: See today's visits
+  → Upcoming: See future visits
+  → All: See all visits
+
+MANAGE VISITS:
+  → Complete: Mark as done ✅
+  → Cancel: Cancel visit ❌
+  → Delete: Remove permanently 🗑️
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+👨‍💼 FOR ADMINS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ACCESS:
+  → Login → Menu ☰ → "All Site Visits"
+
+VIEW ALL VISITS:
+  → Grouped by employee
+  → Shows employee name, avatar, visit count
+  → Color-coded status badges
+
+SEARCH:
+  → Type client name, employee name, or property
+  → Results filter in real-time
+
+FILTER:
+  → Upcoming: Future visits only
+  → All: Past and future visits
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 VISIT STATUS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🟢 SCHEDULED    → Visit is planned
+🔵 COMPLETED    → Visit done successfully
+🔴 CANCELLED    → Visit was cancelled
+🟠 RESCHEDULED  → Visit date changed
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 KEY FEATURES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ Real-time updates
+✓ Beautiful gradient UI
+✓ Easy scheduling with date/time picker
+✓ Status tracking
+✓ Admin oversight
+✓ Secure (RLS enabled)
+✓ Linked to employee accounts
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚠️ TROUBLESHOOTING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Problem: "Unable to load employee info"
+Fix: Ensure employee is registered in tblstaff table
+
+Problem: Visits not showing
+Fix: Check RLS policies are enabled, verify authentication
+
+Problem: Can't schedule visit
+Fix: Check all required fields are filled
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📞 HELP
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Full Documentation: SITE_VISITS_GUIDE.md
+Database Setup: supabase_site_visits_table.sql
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎉 That's it! Start scheduling site visits now!
+
+Last Updated: October 24, 2025
+
+

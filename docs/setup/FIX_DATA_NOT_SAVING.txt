@@ -1,0 +1,119 @@
+═══════════════════════════════════════════════════════════════
+  🚨 DATA NOT PERSISTING - QUICK FIX GUIDE
+═══════════════════════════════════════════════════════════════
+
+Problem: Site visits disappear after refresh
+
+═══════════════════════════════════════════════════════════════
+  ✅ SOLUTION - DO THIS NOW:
+═══════════════════════════════════════════════════════════════
+
+1️⃣ VERIFY TABLE EXISTS
+────────────────────────────────────────────────────────────────
+   a) Open: https://supabase.com/dashboard
+   b) Click: Table Editor (left sidebar)
+   c) Look for: "tblsite_visits" in the table list
+   
+   ❌ NOT THERE? → Run MINIMAL_SETUP.sql (see step 2)
+   ✅ IT'S THERE? → Skip to step 3
+
+2️⃣ CREATE THE TABLE (if missing)
+────────────────────────────────────────────────────────────────
+   a) Open: https://supabase.com/dashboard
+   b) Click: SQL Editor → New Query
+   c) Open file: MINIMAL_SETUP.sql
+   d) Copy ALL contents
+   e) Paste into SQL Editor
+   f) Click: RUN
+   g) Should see: "Success. No rows returned"
+
+3️⃣ RESTART YOUR APP
+────────────────────────────────────────────────────────────────
+   In terminal where Flutter is running:
+   Press: R (capital R for hot restart)
+   OR
+   Stop and run: flutter run
+
+4️⃣ CREATE A TEST VISIT
+────────────────────────────────────────────────────────────────
+   a) Go to: My Site Visits
+   b) Click: Schedule Visit
+   c) Fill in:
+      - Client: TestClient
+      - Contact: 9999999999
+      - Property: TestProperty
+      - Date: TOMORROW (important!)
+      - Time: 10:00 AM
+      - Notes: This is a test
+   d) Click: Schedule Visit
+
+5️⃣ WATCH THE CONSOLE OUTPUT
+────────────────────────────────────────────────────────────────
+   Look for these messages:
+
+   ✅ GOOD (Data is saving):
+   ───────────────────────────────────────────────────────────
+   🔵 Creating site visit with data:
+      Employee ID: 3
+      Client: TestClient
+   ✅ Site visit created successfully: [some-uuid]
+   
+   🔄 Loading visits for employee 3...
+   📦 Found 1 upcoming visits
+   ✅ Loaded 1 visits
+   
+   ❌ BAD (Table missing):
+   ───────────────────────────────────────────────────────────
+   ❌ Error creating visit: relation "public.tblsite_visits" 
+      does not exist
+   
+   → FIX: Go back to step 2 and run MINIMAL_SETUP.sql!
+   
+   ❌ BAD (RLS error):
+   ───────────────────────────────────────────────────────────
+   ❌ Error creating visit: row-level security policy
+   
+   → FIX: This shouldn't happen now (using admin client)
+         Check if MINIMAL_SETUP.sql was run correctly
+
+6️⃣ CHECK IF VISIT APPEARS
+────────────────────────────────────────────────────────────────
+   a) After creating, you should see it in the list
+   b) If not, try changing filter to "All" (instead of "Upcoming")
+   c) If it shows in "All" but not "Upcoming":
+      → The date might be set to past accidentally
+      → Create another visit with TOMORROW's date
+
+7️⃣ VERIFY IN SUPABASE DIRECTLY
+────────────────────────────────────────────────────────────────
+   a) Open: https://supabase.com/dashboard
+   b) Click: Table Editor → tblsite_visits
+   c) You should see your test visit in the table!
+   d) If it's there, data IS saving! ✅
+
+═══════════════════════════════════════════════════════════════
+  📋 CHECKLIST
+═══════════════════════════════════════════════════════════════
+
+  [ ] Table "tblsite_visits" exists in Supabase
+  [ ] Ran MINIMAL_SETUP.sql successfully
+  [ ] App restarted (hot restart)
+  [ ] Created test visit with FUTURE date
+  [ ] Saw "✅ Site visit created successfully" in console
+  [ ] Visit appears in "All" filter
+  [ ] Visit appears in Supabase Table Editor
+
+═══════════════════════════════════════════════════════════════
+  🆘 STILL NOT WORKING?
+═══════════════════════════════════════════════════════════════
+
+Copy and share:
+1. ALL console output (the 🔵 🔄 📦 ✅ ❌ messages)
+2. Screenshot of Supabase Table Editor (tblsite_visits)
+3. Screenshot of the app after creating a visit
+
+See DEBUG_SITE_VISITS.md for detailed troubleshooting
+
+═══════════════════════════════════════════════════════════════
+
+

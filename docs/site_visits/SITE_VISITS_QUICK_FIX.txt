@@ -1,0 +1,24 @@
+═══════════════════════════════════════════════════════════
+  🚀 QUICK FIX FOR SITE VISITS RLS ERROR
+═══════════════════════════════════════════════════════════
+
+ERROR: "new row violates row-level security policy"
+
+✅ SOLUTION (2 MINUTES):
+
+1. Open: https://supabase.com/dashboard
+2. Click: SQL Editor → New Query
+3. Copy ENTIRE file: assets/data/tblsite_visits.sql
+4. Paste into SQL Editor
+5. Click: RUN (or Ctrl+Enter)
+6. Restart your Flutter app
+
+DONE! ✨
+
+═══════════════════════════════════════════════════════════
+
+📖 Full Guide: See SITE_VISITS_FIX_GUIDE.md
+
+═══════════════════════════════════════════════════════════
+
+

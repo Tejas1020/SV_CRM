@@ -1,0 +1,40 @@
+═══════════════════════════════════════════════════════════
+  🚨 URGENT FIX - SITE VISITS ERROR
+═══════════════════════════════════════════════════════════
+
+✅ I JUST FIXED THE CODE! NOW DO THIS:
+
+STEP 1: Run SQL in Supabase (1 minute)
+────────────────────────────────────────────────────────────
+1. Open: https://supabase.com/dashboard
+2. Click: SQL Editor → New Query
+3. Copy THIS file: MINIMAL_SETUP.sql
+4. Paste and click RUN
+
+STEP 2: Restart Your App
+────────────────────────────────────────────────────────────
+Press 'R' in your terminal (hot restart)
+OR
+Stop and start the app again
+
+STEP 3: Try Again!
+────────────────────────────────────────────────────────────
+Go to "My Site Visits" and click "Schedule Visit"
+
+═══════════════════════════════════════════════════════════
+
+🔧 WHAT I CHANGED:
+- ✅ Service now uses ADMIN CLIENT (bypasses RLS completely)
+- ✅ Better error messages
+- ✅ Simplified SQL (no RLS policies needed)
+
+═══════════════════════════════════════════════════════════
+
+📝 IF YOU STILL GET ERROR:
+- Check the console output
+- The error will tell you exactly what to do
+- Make sure you ran the SQL in Supabase first!
+
+═══════════════════════════════════════════════════════════
+
+

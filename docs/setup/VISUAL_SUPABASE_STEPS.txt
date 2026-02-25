@@ -1,0 +1,237 @@
+═══════════════════════════════════════════════════════════
+  📸 VISUAL GUIDE: Supabase SQL Setup
+═══════════════════════════════════════════════════════════
+
+STEP 1: OPEN SUPABASE DASHBOARD
+═══════════════════════════════════════════════════════════
+
+1. Go to: https://supabase.com/dashboard
+2. Select your project
+3. You'll see the sidebar with menu options
+
+═══════════════════════════════════════════════════════════
+STEP 2: FIND SQL EDITOR
+═══════════════════════════════════════════════════════════
+
+In the left sidebar, look for:
+
+┌─────────────────────┐
+│ 🏠 Home            │
+│ 📊 Table Editor    │
+│ 🔑 Authentication  │
+│ 📝 SQL Editor  ← CLICK THIS!
+│ 🗄️  Database       │
+│ ⚙️  Settings       │
+└─────────────────────┘
+
+═══════════════════════════════════════════════════════════
+STEP 3: CREATE NEW QUERY
+═══════════════════════════════════════════════════════════
+
+Once in SQL Editor, you'll see:
+
+┌────────────────────────────────────────────────────┐
+│ SQL Editor                 [+ New query]  ← CLICK! │
+├────────────────────────────────────────────────────┤
+│                                                    │
+│  [Empty editor area]                               │
+│                                                    │
+└────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════
+STEP 4: OPEN THE SQL FILE
+═══════════════════════════════════════════════════════════
+
+In your project folder, find:
+
+📁 new_crm/
+  📄 SETUP_TOKEN_ONCE.sql  ← THIS FILE!
+
+Open it with any text editor (VS Code, Notepad, etc.)
+
+═══════════════════════════════════════════════════════════
+STEP 5: COPY THE ENTIRE CONTENTS
+═══════════════════════════════════════════════════════════
+
+Select ALL text in SETUP_TOKEN_ONCE.sql
+
+It starts with:
+-- ONE-TIME SETUP: Run this ONCE in Supabase SQL Editor
+-- This saves your Facebook token permanently!
+...
+
+It ends with:
+-- Verify the token was saved
+SELECT * FROM public.tblsettings WHERE key = 'facebook_access_token';
+
+Copy EVERYTHING (Ctrl+A, then Ctrl+C)
+
+═══════════════════════════════════════════════════════════
+STEP 6: PASTE IN SUPABASE
+═══════════════════════════════════════════════════════════
+
+Back in Supabase SQL Editor:
+
+┌────────────────────────────────────────────────────┐
+│ SQL Editor                                    [RUN] │
+├────────────────────────────────────────────────────┤
+│ 1  -- ONE-TIME SETUP: Run this ONCE in Supaba...  │
+│ 2  -- This saves your Facebook token perman...    │
+│ 3                                                  │
+│ 4  -- Step 1: Create settings table (if it...     │
+│    [Paste all the SQL here]                        │
+│                                                    │
+└────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════
+STEP 7: RUN THE QUERY
+═══════════════════════════════════════════════════════════
+
+Click the green [RUN] button (top right)
+
+OR press: Ctrl + Enter (Windows) / Cmd + Enter (Mac)
+
+═══════════════════════════════════════════════════════════
+STEP 8: VERIFY SUCCESS
+═══════════════════════════════════════════════════════════
+
+You should see at the bottom:
+
+Option A (Success):
+┌────────────────────────────────────────────────────┐
+│ ✅ Success. No rows returned                      │
+└────────────────────────────────────────────────────┘
+
+Option B (Success with verification):
+┌────────────────────────────────────────────────────┐
+│ Results                                            │
+├────┬─────────────────────────┬──────────────────...│
+│ id │ key                     │ value                │
+├────┼─────────────────────────┼──────────────────...│
+│ 1  │ facebook_access_token   │ EAA495WUZCgP8BP...  │
+└────┴─────────────────────────┴──────────────────...┘
+
+Either one means SUCCESS! ✅
+
+Option C (Error - needs fixing):
+┌────────────────────────────────────────────────────┐
+│ ❌ Error: [some error message]                    │
+└────────────────────────────────────────────────────┘
+
+If you see an error, copy it and send to me!
+
+═══════════════════════════════════════════════════════════
+STEP 9: VERIFY TOKEN WAS SAVED (Optional)
+═══════════════════════════════════════════════════════════
+
+Run this simple query to check:
+
+SELECT * FROM public.tblsettings;
+
+You should see:
+┌────┬─────────────────────────┬──────────────────...│
+│ id │ key                     │ value                │
+├────┼─────────────────────────┼──────────────────...│
+│ 1  │ facebook_access_token   │ EAA495WUZCgP8BP...  │
+└────┴─────────────────────────┴──────────────────...┘
+
+✅ If you see your token - SUCCESS!
+
+═══════════════════════════════════════════════════════════
+STEP 10: HOT RESTART YOUR APP
+═══════════════════════════════════════════════════════════
+
+Go to your Flutter terminal (where app is running)
+
+Press: R
+
+You should see:
+```
+Restarted application in XXXms.
+```
+
+═══════════════════════════════════════════════════════════
+STEP 11: TEST IN APP
+═══════════════════════════════════════════════════════════
+
+1. Login as Admin
+2. Click menu (☰)
+3. Click "Facebook Leads - Auto"
+
+You should now see:
+┌────────────────────────────────────────────────────┐
+│ ✅ Connected! Token saved for future use          │
+│                                                    │
+│ [Fetch All Leads]  [Import 0]                     │
+└────────────────────────────────────────────────────┘
+
+4. Click "Fetch All Leads"
+5. Wait 5-10 seconds
+6. You'll see leads from ALL your pages!
+7. Click "Import XX"
+
+═══════════════════════════════════════════════════════════
+📊 WHAT TO EXPECT IN CONSOLE
+═══════════════════════════════════════════════════════════
+
+Watch your Flutter console for these messages:
+
+When opening page:
+🔍 Loading saved Facebook token...
+✅ Found saved token!
+
+When fetching:
+🔍 Fetching all pages...
+✅ Found 2 page(s)
+🔍 Fetching leads from: Page 1
+✅ Page 1: 10 lead(s)
+🔍 Fetching leads from: Page 2
+✅ Page 2: 6 lead(s)
+✅ Found 16 total lead(s) from 2 page(s)!
+
+When importing:
+🚀 Starting import of 16 leads...
+📝 Processing lead: Priyanka Chikhale
+💾 Inserting lead data: Priyanka Chikhale
+✅ Successfully imported: Priyanka Chikhale
+📝 Processing lead: Pooja Gupta
+💾 Inserting lead data: Pooja Gupta
+✅ Successfully imported: Pooja Gupta
+...
+📊 Import complete: Success=16, Skipped=0, Failed=0
+
+═══════════════════════════════════════════════════════════
+🎉 DONE! FROM NOW ON:
+═══════════════════════════════════════════════════════════
+
+Every time you want to import new leads:
+
+1. Open "Facebook Leads - Auto"
+2. Click "Fetch All Leads"
+3. Click "Import XX"
+4. Done!
+
+No need to paste token again! 🚀
+
+═══════════════════════════════════════════════════════════
+🆘 COMMON ISSUES
+═══════════════════════════════════════════════════════════
+
+Issue: "ℹ️ No saved token found" in console
+Fix: Run the SQL file again in Supabase
+
+Issue: SQL error "relation already exists"
+Fix: This is OK! It means table exists. Scroll down to see
+      if SELECT query shows your token.
+
+Issue: "Failed to fetch pages"
+Fix: Token might be expired. Generate new token from
+     Graph API Explorer and update SETUP_TOKEN_ONCE.sql
+
+Issue: "Failed to import lead"
+Fix: Check console for specific error. Send me the error
+     message if you can't figure it out.
+
+═══════════════════════════════════════════════════════════
+
+

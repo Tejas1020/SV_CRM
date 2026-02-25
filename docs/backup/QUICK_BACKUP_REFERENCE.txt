@@ -1,0 +1,151 @@
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                    📁 BACKUP SYSTEM - QUICK REFERENCE                   ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+╔════════════════════════════════════════════════════════════════════════╗
+║  WHAT'S NEW?                                                            ║
+╠════════════════════════════════════════════════════════════════════════╣
+║  ✨ All backup files are now organized into timestamped folders!       ║
+║  ✨ No more clutter - easy to find and manage backups                  ║
+║  ✨ Each export session gets its own dedicated folder                  ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+╔════════════════════════════════════════════════════════════════════════╗
+║  WHERE ARE MY FILES?                                                    ║
+╠════════════════════════════════════════════════════════════════════════╣
+║  Supabase → Storage → crm-backups → [Timestamped Folders]             ║
+║                                                                         ║
+║  Example:                                                               ║
+║    📁 backup_2025-10-24_14-30-25/                                      ║
+║       ├── complete_backup.json                                         ║
+║       ├── leads.csv                                                    ║
+║       ├── staff.csv                                                    ║
+║       ├── notes.csv                                                    ║
+║       ├── lead_statuses.csv                                            ║
+║       └── database_backup.sql                                          ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+╔════════════════════════════════════════════════════════════════════════╗
+║  BUTTON GUIDE                                                           ║
+╠════════════════════════════════════════════════════════════════════════╣
+║                                                                         ║
+║  🔵 DAILY BACKUP (ALL FORMATS)                                         ║
+║     → Creates 1 folder with JSON + CSV + SQL (6 files total)          ║
+║     → Best for complete backups                                        ║
+║                                                                         ║
+║  🟠 EXPORT CSV                                                         ║
+║     → Creates 1 folder with 4 CSV files                                ║
+║     → Perfect for Excel/Google Sheets                                  ║
+║                                                                         ║
+║  🔷 EXPORT SQL                                                         ║
+║     → Creates 1 folder with 1 SQL file                                 ║
+║     → Perfect for database restoration                                 ║
+║                                                                         ║
+║  🟢 EXPORT JSON                                                        ║
+║     → Creates 1 folder with 1 JSON file                                ║
+║     → Perfect for developers/API                                       ║
+║                                                                         ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+╔════════════════════════════════════════════════════════════════════════╗
+║  FOLDER NAMING                                                          ║
+╠════════════════════════════════════════════════════════════════════════╣
+║  Format: backup_YYYY-MM-DD_HH-MM-SS                                    ║
+║                                                                         ║
+║  Examples:                                                              ║
+║    backup_2025-10-24_14-30-25  =  Oct 24, 2025 at 2:30:25 PM         ║
+║    backup_2025-10-25_09-00-00  =  Oct 25, 2025 at 9:00:00 AM         ║
+║                                                                         ║
+║  Easy to sort by date! ✅                                              ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+╔════════════════════════════════════════════════════════════════════════╗
+║  FILE TYPES EXPLAINED                                                   ║
+╠════════════════════════════════════════════════════════════════════════╣
+║                                                                         ║
+║  📄 complete_backup.json                                               ║
+║     → Full database backup in JSON format                              ║
+║     → Includes all metadata and statistics                             ║
+║     → Best for: Developers, technical staff                            ║
+║                                                                         ║
+║  📊 leads.csv, staff.csv, notes.csv, lead_statuses.csv                ║
+║     → Individual tables in CSV format                                  ║
+║     → User-friendly column names                                       ║
+║     → Best for: Non-technical users, Excel analysis                    ║
+║                                                                         ║
+║  🗄️  database_backup.sql                                               ║
+║     → Complete SQL backup with INSERT statements                       ║
+║     → Can be used to restore database                                  ║
+║     → Best for: Database restoration, disaster recovery                ║
+║                                                                         ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+╔════════════════════════════════════════════════════════════════════════╗
+║  COMMON TASKS                                                           ║
+╠════════════════════════════════════════════════════════════════════════╣
+║                                                                         ║
+║  📌 Daily Backup:                                                      ║
+║     1. Click "Daily Backup (All Formats)"                              ║
+║     2. Wait for success message                                        ║
+║     3. Note the folder name shown                                      ║
+║                                                                         ║
+║  📌 Export for Excel:                                                  ║
+║     1. Click "Export CSV"                                              ║
+║     2. Go to Supabase Storage                                          ║
+║     3. Download CSV files from the folder                              ║
+║     4. Open in Excel/Google Sheets                                     ║
+║                                                                         ║
+║  📌 Delete Old Backups:                                                ║
+║     1. Go to Supabase Storage                                          ║
+║     2. Find old folders by date                                        ║
+║     3. Delete entire folder at once                                    ║
+║                                                                         ║
+║  📌 Find Specific Backup:                                              ║
+║     1. Look at folder names                                            ║
+║     2. Sort by date/time                                               ║
+║     3. Click to view all files inside                                  ║
+║                                                                         ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+╔════════════════════════════════════════════════════════════════════════╗
+║  SUCCESS MESSAGES                                                       ║
+╠════════════════════════════════════════════════════════════════════════╣
+║                                                                         ║
+║  You'll see messages like:                                             ║
+║                                                                         ║
+║  ✅ Daily Backup Complete!                                             ║
+║  📁 Folder: backup_2025-10-24_14-30-25                                 ║
+║  6 files saved (JSON + CSV + SQL)                                      ║
+║                                                                         ║
+║  This tells you EXACTLY where your files are! 🎯                       ║
+║                                                                         ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+╔════════════════════════════════════════════════════════════════════════╗
+║  BENEFITS                                                               ║
+╠════════════════════════════════════════════════════════════════════════╣
+║  ✅ Organized by date/time                                             ║
+║  ✅ Easy to find specific backups                                      ║
+║  ✅ No file clutter                                                    ║
+║  ✅ Simple cleanup (delete whole folders)                              ║
+║  ✅ Professional structure                                             ║
+║  ✅ Clear backup timeline                                              ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+╔════════════════════════════════════════════════════════════════════════╗
+║  TIPS & TRICKS                                                          ║
+╠════════════════════════════════════════════════════════════════════════╣
+║  💡 Create daily backups at the same time each day                     ║
+║  💡 Keep at least 7 days of backups                                    ║
+║  💡 Delete backups older than 30 days to save space                    ║
+║  💡 Use CSV exports for quick data analysis                            ║
+║  💡 Use SQL exports for disaster recovery                              ║
+║  💡 Use JSON exports for API integrations                              ║
+║  💡 Folder names are sortable - newest at bottom                       ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  🎉 Your CRM data is now perfectly organized and safe! 🎉              ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+
